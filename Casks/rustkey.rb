@@ -16,6 +16,8 @@ cask "rustkey" do
 
   app "Rustkey.app"
 
+  uninstall quit: "dev.rustkey.app"
+
   zap trash: [
     "~/Library/Application Support/Rustkey",
     "~/Library/Preferences/dev.rustkey.app.plist",
