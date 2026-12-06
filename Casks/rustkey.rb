@@ -1,10 +1,10 @@
 cask "rustkey" do
-  version "0.2.0"
-  sha256 "d3e5c87398e98c8863ac3667358ece7651ddbb105465cd81bf8bc03077f33ab6"
+  version "0.3.0"
+  sha256 "26601086583e23c861266822da5d175c2f5010c54f68d6a1b0c7e6f4a14960e0"
 
   url "https://github.com/bigin-io/rustkey/releases/download/v#{version}/Rustkey.dmg"
   name "Rustkey"
-  desc "Vietnamese Telex input method"
+  desc "Vietnamese Telex and VNI input method"
   homepage "https://github.com/bigin-io/rustkey"
 
   livecheck do
