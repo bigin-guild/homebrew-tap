@@ -1,6 +1,6 @@
 cask "rustkey" do
-  version "0.5.11"
-  sha256 "b03d0f205ed3454f101a95cad0e6c7af49080aa78804940f5f33735c798e5fa2"
+  version "0.5.12"
+  sha256 "474ab87fd6cb32f8ebcf94bb644eaebf74ff055f5b5af0cd178cf0f94dd529ca"
 
   url "https://github.com/bigin-guild/rustkey/releases/download/v#{version}/Rustkey.dmg"
   name "Rustkey"
